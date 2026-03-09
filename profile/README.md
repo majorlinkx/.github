@@ -17,5 +17,6 @@ TypeScript, Node.js, NestJS, Nuxt.js, React Native, PostgreSQL, AWS, Terraform
 
 ## Connect
 
+- 🏠 [majorlinkx.com](https://majorlinkx.com)
 - 🌐 [majorlinkx.io](https://majorlinkx.io)
 - 🤖 [majorlinkx.ai](https://majorlinkx.ai)

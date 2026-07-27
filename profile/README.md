@@ -1,22 +1,33 @@
 # MajorLinkx LLC
 
-**Custom software & sovereign platform solutions for businesses ready to own their technology.**
+**One company. Four verticals. Same engineering standard.**
 
-We build integrated platforms that replace fragmented SaaS stacks with one system built for how your business works.
+MajorLinkx designs, builds, and operates software. Each vertical has its own focus and its own home on the web, all backed by a single engineering standard.
 
-## What We Do
+## Verticals
 
-- **Custom Software Development**: Full-stack platforms tailored to your operations
-- **Platform Consolidation**: Replace $800-$2K/mo in SaaS tools with one owned system
-- **AI Automation & Consulting**: Intelligent automation that integrates with your existing workflows
-- **Infrastructure & DevOps**: AWS, Terraform, CI/CD pipelines built for scale
+### [MajorLinkx IO](https://majorlinkx.io) — Custom Development
+Full-stack platforms, cloud infrastructure, and managed operations. Home of **Nexus**, our operations platform.
 
-## Our Stack
+### [MajorLinkx AI](https://majorlinkx.ai) — Applied AI
+AI strategy, implementation, and production oversight. Home of **Citadel**, our AI visibility and control platform.
 
-TypeScript, Node.js, NestJS, Nuxt.js, React Native, PostgreSQL, AWS, Terraform
+### [MajorLinkx US](https://majorlinkx.us) — Public Sector
+Compliant cloud, secure citizen-facing portals, and software for federal, state, and local government.
+
+### [MajorLinkx Trust](https://majorlinkx.org) — Compliance & Integrity
+**Sentinel** audits web presence for statutory violations (CIPA, TCPA, ADA, privacy). **Vanguard** verifies freelancer identity, location, and technical skills.
+
+## Stack
+
+TypeScript, Node.js, NestJS, Nuxt 3, Next.js, React Native, PostgreSQL, AWS, Terraform
 
 ## Connect
 
-- 🏠 [majorlinkx.com](https://majorlinkx.com)
-- 🌐 [majorlinkx.io](https://majorlinkx.io)
-- 🤖 [majorlinkx.ai](https://majorlinkx.ai)
+- [majorlinkx.com](https://majorlinkx.com) — Umbrella site
+- [majorlinkx.io](https://majorlinkx.io) — Custom development
+- [majorlinkx.ai](https://majorlinkx.ai) — Applied AI
+- [majorlinkx.us](https://majorlinkx.us) — Public sector
+- [majorlinkx.org](https://majorlinkx.org) — Compliance & integrity
+
+Boca Raton, FL
